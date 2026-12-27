@@ -4,6 +4,13 @@ Agenda brings Notion Calendar to the Light Phone III. Open a date to see the eve
 
 **0.1.2** · Independent community tool · [Build and install](#build-and-install) · [Connect Notion](#connect-once) · [Using Agenda](#read-the-calendar)
 
+<p align="center">
+  <a href="docs/screenshots/month.png"><img src="docs/screenshots/month.png" width="32%" alt="Agenda month view with May 12 circled and dots under dates on the Events calendar"></a>
+  <a href="docs/screenshots/day.png"><img src="docs/screenshots/day.png" width="32%" alt="May 12 agenda with a morning run, design review, lunch and book club"></a>
+  <a href="docs/screenshots/event.png"><img src="docs/screenshots/event.png" width="32%" alt="Book club details showing the time, library room and source calendar"></a>
+</p>
+<p align="center"><em>Month, day and event details · Light SDK previews with sample events</em></p>
+
 Agenda is read-only and installs alongside Light’s Calendar tool. This repository distributes the source. You’ll need a Mac to run the included pairing helper.
 
 ## Build and install
@@ -36,6 +43,12 @@ For updates, build with the same signing key and upload the new APK. The package
 3. In the browser, choose the workspace linked to your Notion Calendar. Review Notion’s permissions. Its user authorization can cover other workspace content and allow writes. Agenda only calls the calendar event listing tool.
 4. Scan the code in the Mac’s Agenda window. Treat it as private. The window closes after 90 seconds or when it loses focus. If the code expires, run the helper again.
 5. Check for a sync time and the expected calendars on the phone. Go back to the month. The Mac can now go offline.
+
+<p align="center">
+  <a href="docs/screenshots/connect.png"><img src="docs/screenshots/connect.png" width="36%" alt="Notion Calendar setup showing the Scan Code button"></a>
+  <a href="docs/screenshots/sync.png"><img src="docs/screenshots/sync.png" width="36%" alt="Connected calendars, last sync time and the Sync Now button"></a>
+</p>
+<p align="center"><em>Before and after pairing · Light SDK previews with sample calendars</em></p>
 
 The helper uses a local browser callback, OAuth and PKCE. It passes a one-time code and verifier to the phone. The phone exchanges them directly with Notion and stores the rotating tokens with the calendar in a private, encrypted file protected by Android Keystore. The Mac helper never receives the access or refresh tokens. There is no companion server.
 
